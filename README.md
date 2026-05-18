@@ -1,14 +1,6 @@
 # Dashboard-for-SaaS-FP-A-KPI-Steering
 This repository contains a Power BI case study focused on SaaS FP&amp;A, KPI steering, cohort analysis, and revenue analytics. The dashboard was designed to help management better understand operational performance, customer quality, revenue drivers, and profitability development.
 
-# SaaS FP&A & Revenue Analytics Dashboard
-
-This repository contains a Power BI case study focused on SaaS FP&A, KPI steering, cohort analysis, and revenue analytics for a fictional Industrial SaaS company operating a predictive maintenance platform.
-
-The objective of the project was to build a scalable KPI and reporting framework that helps management better understand operational performance, customer quality, revenue drivers, and profitability development.
-
----
-
 # Project Scope
 
 The case study focused on combining operational and financial KPIs to create a more transparent and management-oriented reporting structure.
